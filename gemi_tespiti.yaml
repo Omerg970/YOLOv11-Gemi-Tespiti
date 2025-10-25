@@ -1,0 +1,6 @@
+# gemi_tespiti.yaml
+path: datasets/gemi_veri
+train: images/train
+val: images/val
+names:
+  0: gemi

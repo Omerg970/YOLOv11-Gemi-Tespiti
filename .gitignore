@@ -1,0 +1,15 @@
+# Sanal Ortam (ÇOK BÜYÜK, yüklenmemeli)
+yolov11_env/
+
+# Tüm Veri Seti (Resimler, XML'ler, TXT'ler) (ÇOK BÜYÜK, yüklenmemeli)
+datasets/
+
+# Eğitim Sonuçları (Modeli ana dizine taşıyacağız)
+runs/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Colab'dan kalan cache dosyaları
+*.cache
